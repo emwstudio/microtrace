@@ -1,0 +1,8 @@
+id: lie_detector
+name: MicroTrace Lie Detector
+name[zh]: 微迹测谎仪
+version: 1.0.0
+icon: icon.png
+author: OpenBMB Hackathon
+desc: Explainable real-time visual micro-action analysis demo
+desc[zh]: 微迹：可解释的实时视觉微动作分析演示

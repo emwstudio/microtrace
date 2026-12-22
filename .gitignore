@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.superpowers/
+.env
+config.json
+*.log
+ui-preview.jpg
+score-preview.jpg
+needle-preview.jpg
+video-result.jpg
