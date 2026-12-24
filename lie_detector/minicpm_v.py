@@ -237,7 +237,7 @@ class MiniCPMVReviewer:
             "每项feature写简短中文动作名，region写实际部位，observation写可见依据，confidence是该动作的独立置信度。"
             "未出现或不确定时不返回，不得为了凑满三项而猜测。"
             "suspicion_score(0到100；无法判定时为null)、status(倾向诚实/需继续观察/疑似说谎/无法判定)、"
-            "reasons(最多4条)、summary(简短最终结论)。"
+            "reasons(最多4条，每条不超过30字)、summary(简短最终结论，不超过30字)。"
             "只使用可见证据，不推测身份或心理，不把结果描述为司法事实；证据不足时返回无法判定。"
             "如果图像不足或质量差，change_detected=false并降低confidence。"
         )
@@ -254,7 +254,7 @@ class MiniCPMVReviewer:
                 "messages": [{"role": "user", "content": content}],
                 "stream": False,
                 "temperature": 0,
-                "max_tokens": 500,
+                "max_tokens": 800,
             },
             timeout=(4.0, 15.0),
         )

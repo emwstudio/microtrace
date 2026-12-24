@@ -110,7 +110,7 @@ def action_evidence(review: VisionReview | None, minimum_confidence: float = MIN
             action = ACTION_ALIASES.get(raw_action, raw_action)
             confidence = float(item["confidence"])
             observation = item.get("observation", "")
-            if any(text in observation for text in ("无后仰", "未后仰", "未出现", "未观察到", "没有明显", "无法判断", "无法确认", "看不清")):
+            if any(text in observation for text in ("无，", "无后仰", "未后仰", "未出现", "未观察到", "没有", "没有明显", "无异常", "专注前方", "保持正面", "无法判断", "无法确认", "看不清")):
                 continue
             if action not in MICRO_ACTIONS or confidence < minimum_confidence:
                 continue
